@@ -60,7 +60,7 @@ assert verdict["status"] == "PASS"   # PASS / FAIL / TAMPERED
 
 The manifest is read the way the reference implementation reads it (`falsify_prml.load_manifest` and `validate_manifest`); a file that `falsify hash` rejects raises `MalformedResultError` instead of producing a verdict.
 
-For durable tamper-evidence, commit the returned hash to git or to the public registry at [registry.falsify.dev](https://registry.falsify.dev) right after pre-registration, so the claim is anchored somewhere immutable.
+For durable tamper-evidence, commit the returned hash to git or to the public registry at [registry.falsify.dev](https://registry.falsify.dev) right after pre-registration, so the claim is anchored somewhere a later change would be visible.
 
 ## License
 
